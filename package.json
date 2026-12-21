@@ -6,12 +6,13 @@
   "description": "2027vpnrank.blog｜2027 VPN机场榜 - 2027年度机场排行榜与专业评测研究中心",
   "scripts": {
     "dev": "vitepress dev docs",
-    "build": "vitepress build docs && npm run postbuild",
+    "build": "vitepress build docs",
     "postbuild": "node scripts/generate-feeds.mjs && npx pagefind --site docs/.vitepress/dist",
     "preview": "vitepress preview docs",
     "check:links": "node scripts/check-links.mjs",
     "check:seo": "node scripts/check-seo.mjs",
     "check:all": "npm run check:links && npm run check:seo",
+    "indexnow:submit": "node scripts/submit-indexnow.mjs",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {

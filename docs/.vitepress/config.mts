@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress';
 import { brands, SITE_META } from '../data/brands';
 import { faqs } from '../data/faq';
 
-const ALLOW_INDEX = process.env.SITE_INDEX === 'true';
+const ALLOW_INDEX = process.env.SITE_INDEX !== 'false';
 const DOMAIN = SITE_META.domain;
 
 function toCanonical(relativePath: string): string {
@@ -24,7 +24,10 @@ export default defineConfig({
   sitemap: {
     hostname: DOMAIN,
     transformItems(items) {
-      return items.filter((item) => !item.url.includes('/404'));
+      return items.filter((item) => {
+        const clean = item.url.replace(/^\/+/, '');
+        return !clean.startsWith('404') && !clean.startsWith('search');
+      });
     },
   },
   head: [
