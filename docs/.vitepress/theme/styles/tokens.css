@@ -1,0 +1,90 @@
+/* 2027vpnrank.blog — Soft Airy Color-Block Design Tokens */
+:root {
+  /* Bright Azure + Soft Mint + Warm Amber Palette */
+  --ri-bg-page: #f4f8fc;
+  --ri-bg-surface: #ffffff;
+  --ri-bg-subtle: #edf4fb;
+  --ri-bg-muted: #dfeaf6;
+  --ri-navy: #14365d;
+  --ri-navy-soft: #1f4e82;
+  --ri-navy-deep: #102a4a;
+  --ri-cobalt: #2563eb;
+  --ri-cobalt-hover: #1d4ed8;
+  --ri-sky: #0ea5e9;
+  --ri-teal: #0d9488;
+  --ri-teal-soft: rgba(13, 148, 136, 0.1);
+  --ri-cobalt-soft: rgba(37, 99, 235, 0.08);
+  --ri-cobalt-border: rgba(37, 99, 235, 0.18);
+  --ri-amber: #f59e0b;
+  --ri-amber-dark: #b45309;
+  --ri-amber-soft: #fff7e6;
+  --ri-amber-border: rgba(245, 158, 11, 0.32);
+  --ri-emerald: #059669;
+  --ri-emerald-soft: rgba(5, 150, 105, 0.1);
+  --ri-slate-900: #102a43;
+  --ri-slate-700: #334e68;
+  --ri-slate-600: #486581;
+  --ri-slate-500: #627d98;
+  --ri-slate-400: #829ab1;
+  --ri-border: rgba(37, 99, 235, 0.1);
+  --ri-border-strong: rgba(37, 99, 235, 0.18);
+
+  /* Typography */
+  --ri-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+  --ri-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Generous Rounded Radii */
+  --ri-radius-sm: 14px;
+  --ri-radius-md: 22px;
+  --ri-radius-lg: 28px;
+  --ri-radius-xl: 34px;
+  --ri-radius-pill: 9999px;
+
+  /* Soft Airy Elevation */
+  --ri-shadow-xs: 0 2px 10px rgba(37, 99, 235, 0.04);
+  --ri-shadow-sm: 0 8px 24px rgba(37, 99, 235, 0.06), 0 2px 6px rgba(16, 42, 67, 0.03);
+  --ri-shadow-md: 0 14px 38px rgba(37, 99, 235, 0.09), 0 3px 10px rgba(16, 42, 67, 0.04);
+  --ri-shadow-lg: 0 22px 54px rgba(14, 165, 233, 0.13);
+  --ri-shadow-cobalt: 0 10px 26px rgba(37, 99, 235, 0.24);
+
+  /* Golden Sweet-Spot Layout Width */
+  --ri-max-w: 1460px;
+  --ri-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* VitePress Variable Mapping */
+  --vp-c-brand-1: var(--ri-cobalt);
+  --vp-c-brand-2: var(--ri-cobalt-hover);
+  --vp-c-brand-3: #1e40af;
+  --vp-c-brand-soft: var(--ri-cobalt-soft);
+  --vp-c-bg: var(--ri-bg-page);
+  --vp-c-bg-soft: var(--ri-bg-subtle);
+  --vp-c-bg-mute: var(--ri-bg-muted);
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-text-1: var(--ri-slate-900);
+  --vp-c-text-2: var(--ri-slate-600);
+  --vp-c-text-3: var(--ri-slate-500);
+  --vp-c-divider: var(--ri-border);
+  --vp-font-family-base: var(--ri-font-sans);
+  --vp-font-family-mono: var(--ri-font-mono);
+  --vp-nav-height: 68px;
+}
+
+.dark {
+  --ri-bg-page: #0c1b2e;
+  --ri-bg-surface: #12263f;
+  --ri-bg-subtle: #17304f;
+  --ri-bg-muted: #1f3c61;
+  --ri-slate-900: #f0f6fc;
+  --ri-slate-700: #d9e6f2;
+  --ri-slate-600: #b8cbe0;
+  --ri-slate-500: #8ea9c4;
+  --ri-border: rgba(147, 197, 253, 0.16);
+  --ri-border-strong: rgba(147, 197, 253, 0.28);
+  --vp-c-bg: #0c1b2e;
+  --vp-c-bg-soft: #12263f;
+  --vp-c-bg-mute: #17304f;
+  --vp-c-bg-elv: #12263f;
+  --vp-c-text-1: #f0f6fc;
+  --vp-c-text-2: #b8cbe0;
+  --vp-c-text-3: #8ea9c4;
+}

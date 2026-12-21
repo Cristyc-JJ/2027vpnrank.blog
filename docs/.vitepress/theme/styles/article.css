@@ -1,0 +1,90 @@
+/* Article, Guide & Right Sponsor Rail */
+.vp-doc h1 {
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+}
+
+.vp-doc h2 {
+  font-size: 22px;
+  font-weight: 800;
+  margin-top: 2.2rem;
+  border-top: none;
+  border-bottom: 1px solid var(--ri-border);
+  padding-bottom: 0.45rem;
+}
+
+.vp-doc h3 {
+  font-size: 17.5px;
+  font-weight: 700;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--ri-border);
+}
+
+.vp-doc th {
+  background: var(--ri-bg-subtle);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.ri-aside-sponsor {
+  margin-top: 20px;
+  background: var(--ri-bg-surface);
+  border: 1px solid var(--ri-amber-border);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: var(--ri-shadow-xs);
+}
+
+.ri-aside-sponsor .label {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--ri-amber-dark);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.dark .ri-aside-sponsor .label {
+  color: #fcd34d;
+}
+
+.ri-aside-sponsor-head {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.ri-aside-sponsor h4 {
+  font-size: 14px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.ri-aside-sponsor p {
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--ri-slate-600);
+  margin: 0 0 10px;
+}
+
+.ri-inline-sponsor {
+  margin: 28px 0;
+  background: linear-gradient(135deg, rgba(11, 25, 44, 0.04) 0%, rgba(245, 158, 11, 0.09) 100%);
+  border: 1px solid var(--ri-amber-border);
+  border-radius: 16px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
