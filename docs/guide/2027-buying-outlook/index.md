@@ -80,7 +80,7 @@ description: 面向 2027 年的跨境订阅前瞻：预测低价折算泡沫退�
     <strong style="display:block; font-size:15px;">商业披露 · 边缘节点 EdgeNova 2027 主力参考</strong>
     <span style="font-size:13px; color:var(--ri-slate-600);">支持标准开源客户端订阅。¥15/月限时体验月付；45GB/月年付券后折算约 ¥5.9/月（非真实月付价，实付以官网结算页为准）。</span>
   </div>
-  <a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册入口 ↗</a>
+  <a href="https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册入口 ↗</a>
 </div>
 
 ## 延伸阅读

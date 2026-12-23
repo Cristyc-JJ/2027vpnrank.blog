@@ -63,7 +63,7 @@ $$
     <strong style="display:block; font-size:15px;">商业披露 · 边缘节点 EdgeNova 双轨参考</strong>
     <span style="font-size:13px; color:var(--ri-slate-600);">先选 ¥15/月限时体验月付验证本地网络，满意后再核验 45GB/月年付优惠（折算约 ¥5.9/月，非真实月付价）。</span>
   </div>
-  <a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册入口 ↗</a>
+  <a href="https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册入口 ↗</a>
 </div>
 
 ## 延伸阅读

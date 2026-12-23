@@ -136,7 +136,7 @@ iOS 端在 Shadowrocket 中把「全局路由」设为「配置」，并检查�
     <strong style="display:block; font-size:15px;">商业披露 · 边缘节点 EdgeNova AI 场景参考</strong>
     <span style="font-size:13px; color:var(--ri-slate-600);">全线 IPLC 专线与参考 1x 倍率；¥15/月限时体验月付可先测试你的 AI 工具连通性，45GB/月年付折算约 ¥5.9/月（非真实月付价，实付以结算页为准）。</span>
   </div>
-  <a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册测试 ↗</a>
+  <a href="https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册测试 ↗</a>
 </div>
 
 ## 延伸阅读

@@ -3,7 +3,9 @@ import path from 'node:path';
 
 const distDir = path.resolve('docs/.vitepress/dist');
 const expectedAffUrls = [
-  ['边缘节点', 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9'],
+  ['边缘节点 (vip02)', 'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9'],
+  ['边缘节点 (vip03)', 'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9'],
+  ['边缘节点 (vip01)', 'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9'],
   ['极连云', 'https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5'],
   ['光年梯', 'https://gnt001.gntvipaff.cc/#/?code=MGibKzrz'],
   ['速界', 'https://wudaogang.speedworldaff.com/#/register?code=HOJbbjuY'],

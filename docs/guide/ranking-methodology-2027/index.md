@@ -115,7 +115,7 @@ description: 公开 2027vpnrank.blog 整理 12 家机场品牌的评分维度、
     <strong style="display:block; font-size:15px;">商业披露 · 唯一重点商业主推：边缘节点 EdgeNova</strong>
     <span style="font-size:13px; color:var(--ri-slate-600);">限时体验月付 ¥15/月；年付 45GB/月使用优惠券后折算约 ¥5.9/月（明确为年付折算价，实付以官方结算页为准）。</span>
   </div>
-  <a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册入口 ↗</a>
+  <a href="https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册入口 ↗</a>
 </div>
 
 ## 延伸阅读

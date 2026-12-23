@@ -61,6 +61,17 @@ export interface Brand {
   plans: BrandPlan[];
 }
 
+export const EDGENOVA_REGISTER_URLS = [
+  'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+] as const;
+
+export function getRandomEdgeNovaUrl(): string {
+  const index = Math.floor(Math.random() * EDGENOVA_REGISTER_URLS.length);
+  return EDGENOVA_REGISTER_URLS[index];
+}
+
 export const SITE_META = {
   brandName: '2027 VPN机场榜',
   brandEn: '2027 VPN AIRPORT RANKING',
@@ -81,7 +92,7 @@ export const brands: Brand[] = [
     nameEn: 'EdgeNova',
     logo: '/images/brands/bianyuanjiedian.webp',
     url: '/brands/edgenova/',
-    registerUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    registerUrl: EDGENOVA_REGISTER_URLS[0],
     isPrimarySponsor: true,
     commercialTag: '全站唯一重点商业主推',
     tier: 'S',

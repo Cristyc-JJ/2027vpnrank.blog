@@ -47,5 +47,5 @@ description: 从带宽成本、跨境落地稀缺性与节点命名规则三个�
     <strong style="display:block; font-size:15px;">商业披露 · 边缘节点 EdgeNova 1x 倍率参考</strong>
     <span style="font-size:13px; color:var(--ri-slate-600);">第三方公开资料标注全系 1x 流量倍率。¥15/月限时体验月付可先核验节点标注，45GB/月年付折算约 ¥5.9/月（非真实月付价）。</span>
   </div>
-  <a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册核验 ↗</a>
+  <a href="https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册核验 ↗</a>
 </div>

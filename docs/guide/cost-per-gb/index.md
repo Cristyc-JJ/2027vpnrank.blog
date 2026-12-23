@@ -155,7 +155,7 @@ $$
     <strong style="display:block; font-size:15px;">商业披露 · 边缘节点 EdgeNova 价格核验提示</strong>
     <span style="font-size:13px; color:var(--ri-slate-600);">重点方案：¥15/月限时体验月付；45GB/月年付优惠折算约 ¥5.9/月（非真实月付价，年付实付总额与优惠券规则以官方结算页为准）。</span>
   </div>
-  <a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册核验 ↗</a>
+  <a href="https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册核验 ↗</a>
 </div>
 
 ## 相关文章

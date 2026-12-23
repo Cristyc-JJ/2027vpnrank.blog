@@ -20,7 +20,7 @@ description: 2027年机场推荐精选总览，突出全站唯一重点商业主
     全线 IPLC 专线架构、参考 1x 流量倍率与不限设备数。重点关注两类入门方案：<strong>15 元/月限时体验月付</strong>（适合首月试错），以及 <strong>45GB/月年付优惠套餐</strong>（使用优惠券后折算约 5.9 元/月，实付总额与活动期限以官网结算页为准）。
   </p>
   <div style="display:flex; gap:12px; flex-wrap:wrap; margin:16px 0 34px;">
-    <a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber">前往边缘节点官方注册 ↗</a>
+    <a href="https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber">前往边缘节点官方注册 ↗</a>
     <a href="/brands/edgenova/" class="ri-btn ri-btn-ghost">查看完整品牌档案 →</a>
   </div>
 

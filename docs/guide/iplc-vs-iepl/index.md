@@ -39,5 +39,5 @@ description: 用直观的链路视角对比 IPLC 物理专线、IEPL 以太网�
     <strong style="display:block; font-size:15px;">商业披露 · 边缘节点 EdgeNova 专线参考</strong>
     <span style="font-size:13px; color:var(--ri-slate-600);">公开资料标注全线 IPLC 专线与 1x 倍率。¥15/月限时体验月付可先测本地晚高峰；45GB/月年付折算约 ¥5.9/月（非真实月付价）。</span>
   </div>
-  <a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册入口 ↗</a>
+  <a href="https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow" class="ri-btn ri-btn-amber ri-btn-sm">官方注册入口 ↗</a>
 </div>
